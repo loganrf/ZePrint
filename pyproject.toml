@@ -34,7 +34,7 @@ zeprint = "zeprint.__main__:main"
 include = ["zeprint*"]
 
 [tool.setuptools.package-data]
-zeprint = ["web/*", "labels/data/*.json"]
+zeprint = ["web/*", "web/sige/*", "web/sige/fonts/*", "labels/data/*.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
