@@ -230,6 +230,22 @@ renderer. `zeprint/labels/` holds the label plugins, `zeprint/printing/` the
 transports and status parsing, `service.py` the core, `api.py` the REST API
 and web UI, and `integrations/` the MQTT/HA bridge.
 
+### Web UI design
+
+The web UI (`zeprint/web/`) uses the SIGE design system. `zeprint/web/sige/`
+holds its tokens, fonts (Archivo and IBM Plex Mono, SIL OFL), icon sprite,
+mark and favicons. The UI loads nothing from a CDN, so it works offline. The
+theme follows the system setting; **Settings → Appearance** sets Paper or
+Night for one browser.
+
+`sige/tokens.css` is generated. After you change `sige/tokens.json`, run:
+
+```sh
+python scripts/sige_tokens.py
+```
+
+A test fails if `tokens.css` does not match `tokens.json`.
+
 ### Provenance
 
 The labels are ports of the original `satlabel.py`, `tidelabel.py`,
